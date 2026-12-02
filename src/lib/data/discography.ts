@@ -2,7 +2,7 @@
 import { type Release } from "$lib/common";
 
 export const discography: { lastUpdated: number, entries: Array<Release> } = {
-    "lastUpdated": 20261120,
+    "lastUpdated": 20261202,
     "entries": [
         {
             "id": "0001",
@@ -2081,7 +2081,6 @@ export const discography: { lastUpdated: number, entries: Array<Release> } = {
         },
         {
             "id": "0100",
-            "ia_id": "reas7d-0098",
             "title": "\u96f2\u3067\u306e\u751f\u6d3b",
             "artist": "reas",
             "date": 20211231,
@@ -2094,13 +2093,23 @@ export const discography: { lastUpdated: number, entries: Array<Release> } = {
                     "link": "https://reas7.bandcamp.com/album/--29"
                 },
                 {
+                    "site": "yt",
+                    "link": "https://youtu.be/p7VanANDrEs"
+                },
+                {
                     "site": "bc",
+                    "description": "Bandcamp (LIMINAL GARDEN, original release)",
                     "link": "https://liminalgarden.bandcamp.com/album/--10"
                 },
                 {
                     "site": "yt",
-                    "description": "YouTube",
+                    "description": "YouTube (original release)",
                     "link": "https://youtu.be/ndoD9Gx9LPw"
+                },
+                {
+                    "site": "ia",
+                    "description": "Internet Archive (original release)",
+                    "link": "https://archive.org/details/reas7d-0098"
                 }
             ]
         },

@@ -74,14 +74,16 @@
                     <BigCover cover={release.cover} />
                 {/if}
                 <div class="section info-player-padding">
-                    {#if showingText}
-                        <p style="color:#888;">Loading archive.org player embed...</p>
+                    {#if release.ia_id}
+                        {#if showingText}
+                            <p style="color:#888;">Loading archive.org player embed...</p>
+                        {/if}
+                        <iframe width="100%" height="400px" frameborder="0" allow="fullscreen"
+                            src={"https://archive.org/embed/" + (release.ia_id.includes('/') ? release.ia_id + ".flac" : release.ia_id)  + "?playlist=1"}
+                            title="Archive.org player"
+                            onload={() => { showingText = false; }}
+                        ></iframe>
                     {/if}
-                    <iframe width="100%" height="400px" frameborder="0" allow="fullscreen"
-                        src={"https://archive.org/embed/" + (release.ia_id.includes('/') ? release.ia_id + ".flac" : release.ia_id)  + "?playlist=1"}
-                        title="Archive.org player"
-                        onload={() => { showingText = false; }}
-                    ></iframe>
                 </div>
             </div>
             {#if !isMobile}
@@ -112,16 +114,18 @@
                             {@render linkSnippet(link)}
                         {/each}
                     {/if}
-                    {@render linkSnippet({
-                        site: "ia",
-                        link: archiveLinkFlac(release),
-                        description: "Direct Download (FLAC)"
-                    })}
-                    {@render linkSnippet({
-                        site: "ia",
-                        link: archiveLinkMP3(release),
-                        description: "Direct Download (MP3)"
-                    })}
+                    {#if release.ia_id}
+                        {@render linkSnippet({
+                            site: "ia",
+                            link: archiveLinkFlac(release),
+                            description: "Direct Download (FLAC)"
+                        })}
+                        {@render linkSnippet({
+                            site: "ia",
+                            link: archiveLinkMP3(release),
+                            description: "Direct Download (MP3)"
+                        })}
+                    {/if}
                 </ul>
             </div>
         </div>

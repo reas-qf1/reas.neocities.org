@@ -1625,7 +1625,6 @@
       name: Kenichi Fujimoto - Mornin' Good-Bye (朝の別れ)
 
 - id: '0100'
-  ia_id: reas7d-0098
   title: 雲での生活
   artist: reas
   date: 20211231
@@ -1652,11 +1651,17 @@
   links:
     - site: bc
       link: 'https://reas7.bandcamp.com/album/--29'
+    - site: yt
+      link: 'https://youtu.be/p7VanANDrEs'
     - site: bc
+      description: Bandcamp (LIMINAL GARDEN, original release)
       link: 'https://liminalgarden.bandcamp.com/album/--10'
     - site: yt
-      description: YouTube
+      description: YouTube (original release)
       link: 'https://youtu.be/ndoD9Gx9LPw'
+    - site: ia
+      description: Internet Archive (original release)
+      link: 'https://archive.org/details/reas7d-0098'
 
 - id: '0101'
   ia_id: reas7d-0099
