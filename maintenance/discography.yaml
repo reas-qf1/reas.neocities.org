@@ -2250,7 +2250,7 @@
     - site: yt
       link: 'https://youtu.be/gYV5AZVtX5o'
 - id: '0126'
-  ia_id: reas7d-0124
+  ia_id: reas7d-0201
   title: Dream Collection
   artist: reas
   date: 20220814
@@ -2270,7 +2270,13 @@
     - site: bc
       link: 'https://reas7.bandcamp.com/album/dream-collection'
     - site: yt
+      link: 'https://youtu.be/Ffwdr4FuRFo'
+    - site: yt
+      description: YouTube (original upload)
       link: 'https://youtu.be/7RStAqGV7Qo'
+    - site: ia
+      description: Internet Archive (original upload)
+      link: 'https://archive.org/details/reas7d-0124'
   samples:
     - tracks: '6'
       notes: sample unknown

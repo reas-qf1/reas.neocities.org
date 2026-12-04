@@ -2,7 +2,7 @@
 import { type Release } from "$lib/common";
 
 export const discography: { lastUpdated: number, entries: Array<Release> } = {
-    "lastUpdated": 20261202,
+    "lastUpdated": 20261204,
     "entries": [
         {
             "id": "0001",
@@ -2888,7 +2888,7 @@ export const discography: { lastUpdated: number, entries: Array<Release> } = {
         },
         {
             "id": "0126",
-            "ia_id": "reas7d-0124",
+            "ia_id": "reas7d-0201",
             "title": "Dream Collection",
             "artist": "reas",
             "date": 20220814,
@@ -2902,7 +2902,17 @@ export const discography: { lastUpdated: number, entries: Array<Release> } = {
                 },
                 {
                     "site": "yt",
+                    "link": "https://youtu.be/Ffwdr4FuRFo"
+                },
+                {
+                    "site": "yt",
+                    "description": "YouTube (original upload)",
                     "link": "https://youtu.be/7RStAqGV7Qo"
+                },
+                {
+                    "site": "ia",
+                    "description": "Internet Archive (original upload)",
+                    "link": "https://archive.org/details/reas7d-0124"
                 }
             ],
             "samples": [
