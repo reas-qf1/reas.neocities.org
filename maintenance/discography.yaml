@@ -2346,7 +2346,7 @@
       link: 'https://youtu.be/sVc2OM-VDV4'
 
 - id: '0128'
-  ia_id: reas7d-0126
+  ia_id: reas7d-0202
   title: Three Years From Now
   artist: reas
   date: 20220814
@@ -2358,13 +2358,13 @@
     ------------------------------
     
     01. Birds in the Endless Sky: remake of [限りない空ｂｉｒｄｓ](/info?id=0009)
-    02. Daylight: originally released as 日光 from [トラックセット﻿１](/info?id=0022)
+    02. Daylight: originally released as 日光 from [トラックセット１](/info?id=0022)
     03. New World: originally released as ƌ from [夢のシステム](/info?id=0031)
-    04. Into Infinity: originally released as 無限に from [トラックセット﻿﻿２](/info?id=0043)
+    04. Into Infinity: originally released as 無限に from [トラックセット２](/info?id=0043)
     05. Stillness: originally released as 免疫 from [三部作](/info?id=0024)
     06. Spring Flowers: originally released as 無限 from [三部作3](/info?id=0078)
     07. Summer Rains: originally released as 無題 from [時間のかけら](/info?id=0056)
-    08. Winter Winds: originally released as 半ば from [トラックセット﻿﻿２](/info?id=0043)
+    08. Winter Winds: originally released as 半ば from [トラックセット２](/info?id=0043)
     09. Lone Clouds: a mix of 曇った and 思い from [隔離](/info?id=0034)
     10. Sorrow: originally released as 悲哀 from [悲哀](/info?id=0053)
     11. Surface: originally released as [表面](/info?id=0036)
@@ -2373,7 +2373,13 @@
     - site: bc
       link: 'https://reas7.bandcamp.com/album/three-years-from-now'
     - site: yt
+      link: 'https://youtu.be/iv7d-veKZco'
+    - site: yt
+      description: YouTube (original upload)
       link: 'https://youtu.be/62SvKwyVvCw'
+    - site: ia
+      description: Internet Archive (original upload)
+      link: 'https://archive.org/details/reas7d-0126'
 
 - id: '0129'
   ia_id: reas7d-0127

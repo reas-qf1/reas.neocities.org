@@ -2,7 +2,7 @@
 import { type Release } from "$lib/common";
 
 export const discography: { lastUpdated: number, entries: Array<Release> } = {
-    "lastUpdated": 20261204,
+    "lastUpdated": 20261212,
     "entries": [
         {
             "id": "0001",
@@ -2964,13 +2964,13 @@ export const discography: { lastUpdated: number, entries: Array<Release> } = {
         },
         {
             "id": "0128",
-            "ia_id": "reas7d-0126",
+            "ia_id": "reas7d-0202",
             "title": "Three Years From Now",
             "artist": "reas",
             "date": 20220814,
             "category": "reas: albums",
             "cover": "0128.png",
-            "description": "A re-cut and remaster of various tracks released under the \"\u30ea\u30e9\u30c3\u30af\u30b9\u3057\u3066\u7720\u308b\" moniker from August 2019 to August 2021.\n\n------------------------------\n\n01. Birds in the Endless Sky: remake of [\u9650\u308a\u306a\u3044\u7a7a\uff42\uff49\uff52\uff44\uff53](/info?id=0009)\n02. Daylight: originally released as \u65e5\u5149 from [\u30c8\u30e9\u30c3\u30af\u30bb\u30c3\u30c8\ufeff\uff11](/info?id=0022)\n03. New World: originally released as \u018c from [\u5922\u306e\u30b7\u30b9\u30c6\u30e0](/info?id=0031)\n04. Into Infinity: originally released as \u7121\u9650\u306b from [\u30c8\u30e9\u30c3\u30af\u30bb\u30c3\u30c8\ufeff\ufeff\uff12](/info?id=0043)\n05. Stillness: originally released as \u514d\u75ab from [\u4e09\u90e8\u4f5c](/info?id=0024)\n06. Spring Flowers: originally released as \u7121\u9650 from [\u4e09\u90e8\u4f5c3](/info?id=0078)\n07. Summer Rains: originally released as \u7121\u984c from [\u6642\u9593\u306e\u304b\u3051\u3089](/info?id=0056)\n08. Winter Winds: originally released as \u534a\u3070 from [\u30c8\u30e9\u30c3\u30af\u30bb\u30c3\u30c8\ufeff\ufeff\uff12](/info?id=0043)\n09. Lone Clouds: a mix of \u66c7\u3063\u305f and \u601d\u3044 from [\u9694\u96e2](/info?id=0034)\n10. Sorrow: originally released as \u60b2\u54c0 from [\u60b2\u54c0](/info?id=0053)\n11. Surface: originally released as [\u8868\u9762](/info?id=0036)\n12. Ascension: originally released as \u4e0a\u6607 from [\u4e09\u90e8\u4f5c2](/info?id=0041)",
+            "description": "A re-cut and remaster of various tracks released under the \"\u30ea\u30e9\u30c3\u30af\u30b9\u3057\u3066\u7720\u308b\" moniker from August 2019 to August 2021.\n\n------------------------------\n\n01. Birds in the Endless Sky: remake of [\u9650\u308a\u306a\u3044\u7a7a\uff42\uff49\uff52\uff44\uff53](/info?id=0009)\n02. Daylight: originally released as \u65e5\u5149 from [\u30c8\u30e9\u30c3\u30af\u30bb\u30c3\u30c8\uff11](/info?id=0022)\n03. New World: originally released as \u018c from [\u5922\u306e\u30b7\u30b9\u30c6\u30e0](/info?id=0031)\n04. Into Infinity: originally released as \u7121\u9650\u306b from [\u30c8\u30e9\u30c3\u30af\u30bb\u30c3\u30c8\uff12](/info?id=0043)\n05. Stillness: originally released as \u514d\u75ab from [\u4e09\u90e8\u4f5c](/info?id=0024)\n06. Spring Flowers: originally released as \u7121\u9650 from [\u4e09\u90e8\u4f5c3](/info?id=0078)\n07. Summer Rains: originally released as \u7121\u984c from [\u6642\u9593\u306e\u304b\u3051\u3089](/info?id=0056)\n08. Winter Winds: originally released as \u534a\u3070 from [\u30c8\u30e9\u30c3\u30af\u30bb\u30c3\u30c8\uff12](/info?id=0043)\n09. Lone Clouds: a mix of \u66c7\u3063\u305f and \u601d\u3044 from [\u9694\u96e2](/info?id=0034)\n10. Sorrow: originally released as \u60b2\u54c0 from [\u60b2\u54c0](/info?id=0053)\n11. Surface: originally released as [\u8868\u9762](/info?id=0036)\n12. Ascension: originally released as \u4e0a\u6607 from [\u4e09\u90e8\u4f5c2](/info?id=0041)",
             "links": [
                 {
                     "site": "bc",
@@ -2978,7 +2978,17 @@ export const discography: { lastUpdated: number, entries: Array<Release> } = {
                 },
                 {
                     "site": "yt",
+                    "link": "https://youtu.be/iv7d-veKZco"
+                },
+                {
+                    "site": "yt",
+                    "description": "YouTube (original upload)",
                     "link": "https://youtu.be/62SvKwyVvCw"
+                },
+                {
+                    "site": "ia",
+                    "description": "Internet Archive (original upload)",
+                    "link": "https://archive.org/details/reas7d-0126"
                 }
             ]
         },
